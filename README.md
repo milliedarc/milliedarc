@@ -15,7 +15,7 @@ Most of what I build is for clients and colleagues, so the repositories are priv
 
 ### Public projects
 
-- **[Vinyl Shelf](https://github.com/milliedarc/vinyl-shelf):** your Spotify library as an interactive 3D record shelf, built with Laravel, Vue 3, TypeScript, and GSAP.
+- **[Vinyl Shelf](https://github.com/milliedarc/vinyl-shelf):** see your Spotify library as an interactive 3D record shelf, built with Laravel, Vue 3, TypeScript, and GSAP.
 
 ### What I work with
 
